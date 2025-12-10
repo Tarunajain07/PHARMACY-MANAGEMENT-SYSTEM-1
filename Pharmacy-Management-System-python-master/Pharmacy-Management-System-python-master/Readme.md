@@ -1,17 +1,1 @@
-#Pharmacy Management System Project in Python
-
-
-###video Demo - https://youtu.be/eSfkax1PPL4
-
-***** IF YOU FIND ANY ERRORS OR ANY PROBLEMS RELATED THIS PROGRAM, FEEL FREE TO CONTACT US *****  
-
-
-***** LEAVE A COMMENT IF YOU LOVED OUR WORK *****
-
-
-***** FOR MORE PROJECTS :- https://projectworlds.in/ *****
-
-
-
-
-THANK YOU FOR DOWNLOADING :) 
+A Pharmacy Management System that simplifies medicine inventory tracking, prescription handling, sales management, and customer records. It ensures accuracy, efficiency, and smooth daily operations for pharmacies through a clear, organized, and reliable interface.
